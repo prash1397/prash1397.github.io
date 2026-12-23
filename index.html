@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Prashant Kumar</title>
+<meta name="description" content="Prashant Kumar: Master of Finance student at Frankfurt School, previously almost six years in risk at American Express. Experience, research and interests.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta property="og:title" content="Prashant Kumar">
+<meta property="og:description" content="Credit risk, payments, machine learning and interest rates, plus research on how shocks travel between companies.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://prash1397.github.io/">
+<meta property="og:image" content="https://prash1397.github.io/link-preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Prashant Kumar in huge black letters on orange, under lines showing how a rate rise moves the economy">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://prash1397.github.io/">
+<link rel="stylesheet" href="style.css">
+<script>try{if(localStorage.flip==='1')document.documentElement.dataset.flip=''}catch(e){}</script>
+</head>
+<body>
+<header class="bar">
+  <a class="mono-mark" href="#top" aria-label="Prashant Kumar, back to top">PK</a>
+  <p class="where">Frankfurt am Main<br>Finance, risk, data</p>
+  <nav aria-label="Main"><a href="#experience">Experience</a><a href="#research">Research</a><a href="#interests">Interests</a><a href="#contact">Contact</a></nav>
+  <button id="motion" type="button" aria-pressed="false">Pause</button>
+  <button id="flip" type="button" aria-pressed="false">Invert</button>
+  <a class="in" href="https://www.linkedin.com/in/prashant-kumar1397/">LinkedIn</a>
+</header>
+
+<main id="top">
+<section class="hero">
+  <canvas id="lines" role="img" aria-label="Moving lines showing how a rate change affects equity markets, GDP growth and credit risk over five years."></canvas>
+  <div class="ticker" id="ticker"><span aria-live="polite">What tends to follow a rate rise</span><button id="raise" type="button" aria-pressed="true">Raise rates</button><button id="cut" type="button" aria-pressed="false">Cut rates</button></div>
+  <h1><span class="fit">Prashant</span><i class="hatch" aria-hidden="true"></i><span class="fit">Kumar</span></h1>
+</section>
+
+<section class="grid intro">
+  <div class="c7 big"><p>I study how risk builds up and how it spreads.</p></div>
+  <div class="c5"><p>I'm a Master of Finance student at Frankfurt School. Before that I spent almost six years in risk at American Express, most of them building credit risk models.</p><p class="note">The lines above show what tends to follow a one point rise in interest rates. Stocks react at once, by <a href="https://www.federalreserve.gov/econres/feds/what-explains-the-stock-market39s-reaction-to-federal-reserve-policy.htm">about 1% for every surprise quarter point</a>. GDP is <a href="https://www.bis.org/review/r250311a.htm">about 0.4% lower after 18 months</a>. Banks' loan loss rates rise <a href="https://www.bis.org/publ/work1346.pdf">about 0.1 points over three to five years</a>. These are averages from published studies, and the line heights are illustrative.</p></div>
+</section>
+
+<section id="experience">
+  <h2 class="strip"><span>Experience</span></h2>
+  <div class="grid">
+    <div class="c3 when">2022 to 2026<br>Gurgaon, India</div>
+    <div class="c9 job"><h3>American Express, credit risk</h3><p class="role">Senior Analyst, Risk Management</p></div>
+    <div class="c6 fig"><b>$5M</b><p>I developed and maintained the XGBoost model that estimates probability of default across the global corporate portfolio, with a projected $5 million gain in profitability over two years.</p></div>
+    <div class="c4 fig"><b>1%</b><p>I built a spend-intelligence feature from customer behaviour data that contributed to a 1% improvement in the model's Gini, the measure of how well it separates good risks from bad.</p></div>
+    <div class="c2 hatch"></div>
+    <div class="c4"><p>I automated a defaults dashboard in Python and Tableau and presented the findings to senior leadership.</p></div>
+    <div class="c4"><p>I validated model outputs with governance teams so that lending decisions stayed within the regulatory framework.</p></div>
+    <div class="c4 last"><p>I read financial statements and tracked the macroeconomic trends that could affect the company's markets.</p></div>
+
+    <div class="c3 when">2020 to 2022<br>Gurgaon, India</div>
+    <div class="c9 job"><h3>American Express, risk products</h3><p class="role">Product Analyst</p></div>
+    <div class="c2 hatch"></div>
+    <div class="c5 fig"><b>30+</b><p>I managed the deployment of more than 30 commercial risk data products used in underwriting, exposure monitoring and risk reporting.</p></div>
+    <div class="c5 fig"><b>$50K</b><p>I also started data-quality fixes in core financial datasets that were worth over $50,000.</p></div>
+
+    <div class="c3 when">Summer 2019<br>Tübingen, Germany</div>
+    <div class="c9 job"><h3>University of Tübingen, sports economics</h3><p class="role">Student Assistant</p></div>
+    <div class="c7"><p>I scraped, cleaned and analysed data in R to study whether the emotional swings of a football match change how much alcohol people drink.</p></div>
+    <div class="c5 hatch"></div>
+  </div>
+</section>
+
+<section class="inv" id="research">
+  <h2 class="strip"><span>Research</span></h2>
+  <div class="split">
+    <figure class="stick">
+      <div class="stage"><canvas id="city" role="img" aria-label="3D city of 420 towers. Tower height is the share of one company's volatility uncertainty that comes from another company. The technology quarter is far taller than the clean energy quarter."></canvas><span id="tip" aria-hidden="true"></span></div>
+      <figcaption>
+        <p>This city is data from my master's project. Each tower shows how much of one company's volatility comes from another. <b class="k tech">Solid</b> towers are shocks from a technology company, <b class="k clean">outlined</b> ones from a clean energy company. Drag to turn it.</p>
+        <p class="ctl"><label for="from">Shocks sent by</label> <select id="from"><option value="">all companies</option></select></p>
+        <p id="read" aria-live="polite"></p>
+      </figcaption>
+    </figure>
+    <div class="flow">
+      <div class="big2"><p class="huge">When technology shakes, clean energy feels it</p></div>
+      <div><p>For my master's project at IIT Kanpur I measured how volatility travels between 11 technology and 10 clean energy companies listed in the US, using daily prices from 2010 to 2019.</p></div>
+      <div class="fig"><b>27%</b><p>of the volatility uncertainty of an average clean energy company came from technology companies.</p></div>
+      <div class="fig"><b>16%</b><p>went the other way, from clean energy to an average technology company.</p></div>
+      <div class="fig"><b>54%</b><p>of all uncertainty in the system came from other companies and not from a company's own shocks.</p></div>
+      <div><p>Links also tightened under stress. Estimated over rolling 200-day windows, total connectedness peaked around 2012 and 2016, when the S&amp;P 500 was also struggling.</p></div>
+      <div><h3>How it works</h3><p>The project follows the connectedness framework of Diebold and Yilmaz. A vector autoregression with four lags, kept manageable with LASSO, forecasts each company's range-based volatility ten days ahead. The forecast error is then divided up according to which company's shocks it is attributed to.</p></div>
+      <div class="net"><h3>Who sends shocks and who absorbs them</h3><p class="note">Shocks sent minus shocks received, in percentage points. <b class="k tech">Technology</b> <b class="k clean">Clean energy</b></p><div id="net"></div></div>
+      <div><p class="note">“Estimating connectedness between technology companies and clean energy companies”, June 2020. Advisor: Dr. Wasim Ahmad.</p></div>
+    </div>
+  </div>
+  <details><summary>See the full table of estimates</summary><p class="note">Each row shows where that company's volatility uncertainty comes from, in percent. Rows may not add up to exactly 100 because of rounding.</p><div class="scroll" id="tab" tabindex="0" role="region" aria-label="Full table of estimates"></div></details>
+</section>
+
+<section id="interests">
+  <h2 class="strip"><span>What I follow and enjoy</span></h2>
+  <div class="kin">
+    <div class="rows" aria-hidden="true"><p>Risk</p><p>Rates</p><p>Payments</p><p>Models</p></div>
+    <div class="cards">
+      <article><h3>Credit risk</h3><p>One of my favourite topics, and the core of my work so far, from building default models to validating them.</p></article>
+      <article><h3>Payments technology</h3><p>I worked at a payments company for almost six years, and I still follow the news on how the technology behind payments is changing.</p></article>
+      <article><h3>AI and machine learning research</h3><p>I used machine learning to predict defaults at work, and I keep up with new research in the field.</p></article>
+      <article><h3>Fed and ECB interest rates</h3><p>I follow the rate decisions of both central banks and what they mean for bond markets. I'm also in the Fixed Income department of FS Invest, Frankfurt School's student investment club, and interested in sovereign credit.</p></article>
+      <article><h3>Architecture photography</h3><p>I have photographed buildings since 2015 and was a secretary of the Photography Club at IIT Kanpur.</p></article>
+      <article><h3>DJing</h3><p>I make song mixes and transitions as a hobby.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <h2 class="strip"><span>Education and skills</span></h2>
+  <div class="grid">
+    <div class="c3 when">2026 to 2028<br>Frankfurt am Main</div>
+    <div class="c9 job"><h3>Frankfurt School of Finance &amp; Management</h3><p class="role">Master of Finance</p><p>Concentration in capital markets and risk management. Current grade 1.0, the best possible. Courses include Foundations of Finance and Financial Products and Modelling.</p></div>
+    <div class="c3 when">2015 to 2020<br>Kanpur, India</div>
+    <div class="c9 job"><h3>Indian Institute of Technology, Kanpur</h3><p class="role">BS-MS dual degree in Economics</p><p>Final grade 10.0 out of 10.0. Courses included econometrics, probability and statistics, and machine learning.</p></div>
+    <div class="c4"><h3>Tools</h3><p>Python, SQL, R, Tableau, Excel and Google Cloud Platform.</p></div>
+    <div class="c4"><h3>Languages</h3><p>English and Hindi (native), German (C1).</p></div>
+    <div class="c4 hatch"></div>
+    <div class="c6 fig"><b>Top 5%</b><p>SVP Star Award at American Express, given to the top 5% of performers in the business unit, 2024.</p></div>
+    <div class="c6 fig"><b>715</b><p>GMAT Focus Edition, 99th percentile, 2025.</p></div>
+  </div>
+</section>
+</main>
+
+<footer id="contact">
+  <h2 class="strip"><span>Get in touch</span></h2>
+  <div class="rings"><canvas id="rings" aria-hidden="true"></canvas><a href="https://www.linkedin.com/in/prashant-kumar1397/">Message me<small>on LinkedIn</small></a></div>
+  <p class="end">I'm based in Frankfurt am Main. If you want to work with me, hire me or talk about any of the topics above, send me a message.</p>
+</footer>
+<script src="site.js"></script>
+</body>
+</html>
